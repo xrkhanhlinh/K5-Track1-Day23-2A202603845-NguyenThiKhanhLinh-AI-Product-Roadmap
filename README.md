@@ -1,6 +1,6 @@
 <p align="center">
   <img alt="Python" src="https://img.shields.io/badge/python-3.9%2B-2e548a?style=flat-square">
-  <img alt="Buổi" src="https://img.shields.io/badge/th%E1%BB%B1c%20h%C3%A0nh-60%20ph%C3%BAt-1a3355?style=flat-square">
+  <img alt="Buổi" src="https://img.shields.io/badge/th%E1%BB%B1c%20h%C3%A0nh-60%20ph%C3%Bút-1a3355?style=flat-square">
   <img alt="Hình thức" src="https://img.shields.io/badge/theo%20nh%C3%B3m%20%C2%B7%20n%E1%BB%99p%20c%C3%A1%20nh%C3%A2n-kh%C3%B4ng%20c%E1%BA%A7n%20API%20key-2f8f5b?style=flat-square">
   <img alt="Track" src="https://img.shields.io/badge/AI20K-Track%201%20%C2%B7%20Day%2023-667085?style=flat-square">
 </p>
@@ -102,13 +102,13 @@ Giờ tính từ lúc bắt đầu thực hành; trên lịch của slide (trang
 
 ## 1. Thông tin người nộp
 
-- Họ và tên: <!-- Điền -->
-- Mã học viên: <!-- Điền -->
-- Lớp: <!-- Điền -->
-- Nhóm: <!-- Điền: tên hoặc số nhóm -->
-- Thành viên nhóm: <!-- Điền: chỉ họ tên, cách nhau bằng dấu ;. Làm một mình thì ghi tên mình -->
-- Repo làm chung của nhóm: <!-- Điền: link repo nhóm commit cuối buổi, hoặc ghi "làm một mình" -->
-- Sản phẩm AI của nhóm: <!-- Điền: một câu, sản phẩm làm gì, cho ai -->
+- Họ và tên: <!-- Điền thông tin cá nhân -->
+- Mã học viên: <!-- Điền mã học viên -->
+- Lớp: <!-- Điền lớp -->
+- Nhóm: <!-- Điền mã nhóm -->
+- Thành viên nhóm: <!-- Điền họ tên thành viên, cách nhau bằng dấu ; -->
+- Repo làm chung của nhóm: <!-- Điền link GitHub nhóm commit cuối buổi, hoặc ghi "làm một mình" -->
+- Sản phẩm AI của nhóm: AgentTrace Tracing — nền tảng quan sát, giám sát và hỗ trợ gỡ lỗi hệ thống Multi-Agent bằng trace, bằng chứng và quy trình phê duyệt.
 
 | Nhiệm vụ | File |
 |---|---|
